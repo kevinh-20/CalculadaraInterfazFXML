@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="ec.edu.espoch.calculadarainterfazfxml.controller.interfaces.InterfaceCalculadoraController"
+      alignment="CENTER"
+      spacing="18"
+      stylesheets="@/styles/interfacecalculadora.css"
+      styleClass="main-container">
+
+    <padding>
+        <Insets top="35" right="35" bottom="35" left="35"/>
+    </padding>
+
+    <Label text="📱 Calculadora"
+           styleClass="title-label"/>
+
+    <VBox alignment="CENTER"
+          spacing="12"
+          styleClass="calculator-card">
+
+        <TextField fx:id="txtNumeroUno"
+                   promptText="Primer número"
+                   styleClass="input-field"/>
+
+        <TextField fx:id="txtNumeroDos"
+                   promptText="Segundo número"
+                   styleClass="input-field"/>
+
+        <Button text="+ Sumar"
+                onAction="#sumarNumeros"
+                styleClass="operator-button"/>
+
+        <Button text="− Restar"
+                onAction="#restarNumeros"
+                styleClass="operator-button"/>
+
+        <Button text="× Multiplicar"
+                onAction="#multiplicarNumeros"
+                styleClass="operator-button"/>
+
+        <Button text="÷ Dividir"
+                onAction="#dividirNumeros"
+                styleClass="operator-button"/>
+
+        <Label fx:id="lblResultado"
+               text="Resultado"
+               styleClass="result-label"/>
+
+    </VBox>
+
+</VBox>

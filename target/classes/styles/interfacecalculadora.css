@@ -1,0 +1,73 @@
+.main-container {
+    -fx-background-color: linear-gradient(to bottom, #7FDBFF, #4FC3F7, #0288D1);
+}
+
+.calculator-card {
+    -fx-background-color: rgba(255,255,255,0.90);
+    -fx-background-radius: 30;
+    -fx-padding: 30;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.35), 20, 0.2, 0, 6);
+}
+
+.title-label {
+    -fx-text-fill: #006064;
+    -fx-font-size: 30px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Segoe UI";
+}
+
+.input-field {
+    -fx-background-color: #E0F7FA;
+    -fx-background-radius: 20;
+    -fx-border-radius: 20;
+    -fx-border-color: #4DD0E1;
+    -fx-border-width: 2;
+    -fx-text-fill: #004D40;
+    -fx-prompt-text-fill: #607D8B;
+    -fx-font-size: 17px;
+    -fx-padding: 12;
+    -fx-pref-width: 260;
+}
+
+.input-field:focused {
+    -fx-border-color: #00BCD4;
+    -fx-background-color: white;
+}
+
+.operator-button {
+    -fx-background-color: linear-gradient(to bottom, #00BCD4, #0097A7);
+    -fx-text-fill: white;
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Segoe UI";
+    -fx-background-radius: 30;
+    -fx-pref-width: 230;
+    -fx-pref-height: 52;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0,150,200,0.4), 8, 0.2, 0, 3);
+}
+
+.operator-button:hover {
+    -fx-background-color: linear-gradient(to bottom, #4DD0E1, #00ACC1);
+    -fx-scale-x: 1.04;
+    -fx-scale-y: 1.04;
+}
+
+.operator-button:pressed {
+    -fx-background-color: linear-gradient(to bottom, #00838F, #006064);
+    -fx-scale-x: 0.98;
+    -fx-scale-y: 0.98;
+}
+
+.result-label {
+    -fx-text-fill: #00695C;
+    -fx-font-size: 21px;
+    -fx-font-weight: bold;
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: #FFF8E1;
+    -fx-background-radius: 20;
+    -fx-padding: 12;
+    -fx-border-color: #FFD54F;
+    -fx-border-radius: 20;
+    -fx-border-width: 2;
+}
